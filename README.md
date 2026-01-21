@@ -62,7 +62,7 @@ password_gen_UI/
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/your-username/secure-pass-gen.git
+   git clone https://github.com/W1ckeddamn/Secure-Password-Generator.git
    cd secure-pass-gen
    ```
 
