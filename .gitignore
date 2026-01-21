@@ -1,0 +1,22 @@
+# Виртуальное окружение (твоя папка .venv)
+.venv/
+venv/
+ENV/
+
+# Кэш Python (папки __pycache__)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Настройки VS Code
+.vscode/
+
+# Результаты сборки PyInstaller (твои exe и временные файлы)
+build/
+dist/
+*.spec
+output/
+
+# Логи и временные файлы
+*.log
